@@ -16,5 +16,5 @@ app.use(taskroute)
 
 
 app.listen(port,()=>{
-    console.log("SERVER IS RUNNING ON....."+port)
+    console.log("server is up and running on ....."+port)
 })
